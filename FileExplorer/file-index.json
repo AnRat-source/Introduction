@@ -25,23 +25,8 @@
         "children": [
           {
             "type": "file",
-            "name": "Evolution-Sandbox.html",
-            "path": "FileExplorer/Misc/Fun/Evolution-Sandbox.html"
-          },
-          {
-            "type": "file",
-            "name": "Fluid-Lab.html",
-            "path": "FileExplorer/Misc/Fun/Fluid-Lab.html"
-          },
-          {
-            "type": "file",
             "name": "GHOSTLINE-v2.html",
             "path": "FileExplorer/Misc/Fun/GHOSTLINE-v2.html"
-          },
-          {
-            "type": "file",
-            "name": "Gravity-Lab.html",
-            "path": "FileExplorer/Misc/Fun/Gravity-Lab.html"
           },
           {
             "type": "file",
@@ -179,6 +164,32 @@
       },
       {
         "type": "directory",
+        "name": "Labs",
+        "children": [
+          {
+            "type": "file",
+            "name": "Evolution-Sandbox.html",
+            "path": "FileExplorer/Misc/Labs/Evolution-Sandbox.html"
+          },
+          {
+            "type": "file",
+            "name": "Fluid-Lab.html",
+            "path": "FileExplorer/Misc/Labs/Fluid-Lab.html"
+          },
+          {
+            "type": "file",
+            "name": "Gravity-Lab.html",
+            "path": "FileExplorer/Misc/Labs/Gravity-Lab.html"
+          },
+          {
+            "type": "file",
+            "name": "Nano-LLM.html",
+            "path": "FileExplorer/Misc/Labs/Nano-LLM.html"
+          }
+        ]
+      },
+      {
+        "type": "directory",
         "name": "Random",
         "children": [
           {
@@ -280,11 +291,6 @@
             "type": "file",
             "name": "HTML-Maker.html",
             "path": "FileExplorer/Tools/Utilities/HTML-Maker.html"
-          },
-          {
-            "type": "file",
-            "name": "Nano-LLM.html",
-            "path": "FileExplorer/Tools/Utilities/Nano-LLM.html"
           },
           {
             "type": "file",
