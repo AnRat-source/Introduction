@@ -183,6 +183,11 @@
           },
           {
             "type": "file",
+            "name": "mini-gps.html",
+            "path": "FileExplorer/Misc/Labs/mini-gps.html"
+          },
+          {
+            "type": "file",
             "name": "Nano-LLM.html",
             "path": "FileExplorer/Misc/Labs/Nano-LLM.html"
           }
